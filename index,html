@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for FARM FLYOVER by ROBIFIED Studios.">
+  <title>Privacy Policy | FARM FLYOVER</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      background: #f5f8f3;
+      color: #263329;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.05);
+    }
+    h1, h2 { color: #315d3b; }
+    h1 { margin-bottom: 5px; }
+    .brand { color: #6b826d; font-weight: bold; }
+    footer {
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      color: #66736a;
+      font-size: 14px;
+    }
+    a { color: #315d3b; }
+    @media(max-width:600px) {
+      main { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <div class="brand">FARM FLYOVER | ROBIFIED Studios</div>
+  <p>Effective date: December 25, 2026</p>
+
+  <p>ROBIFIED Studios ("we," "our," or "us") respects your privacy. This Privacy Policy explains how information is handled when you use FARM FLYOVER, our mobile game.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>FARM FLYOVER is designed to be playable without creating an account or providing your name, email address, or other direct identifying information.</p>
+  <p>Game progress and settings are stored locally on your device. We do not operate player accounts, online leaderboards, or cloud-based save systems.</p>
+
+  <h2>2. Advertising</h2>
+  <p>FARM FLYOVER may display advertisements through Google AdMob or other advertising services when advertising is enabled.</p>
+  <p>These advertising providers may automatically collect or process information such as advertising identifiers, device information, IP address, approximate location derived from IP address, ad interaction information, and diagnostic data, as permitted by applicable settings and law.</p>
+  <p>This information may be used to deliver, measure, personalize, and improve advertisements, prevent fraud, and maintain advertising services.</p>
+  <p>Advertising providers process information under their own privacy policies and terms. We do not directly receive all information collected by these providers.</p>
+
+  <h2>3. Third-Party Services</h2>
+  <p>Our game may use third-party services, including Google AdMob, to provide advertising. These services may process information according to their own privacy policies.</p>
+  <p>For more information about Google's privacy practices, visit:
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </p>
+
+  <h2>4. Data Storage and Security</h2>
+  <p>Game progress is stored locally on your device. Deleting the game or clearing its app data may remove locally stored progress.</p>
+  <p>We do not operate our own player-account database or cloud-save service.</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>FARM FLYOVER is not intentionally designed to collect personal information directly from children. We do not knowingly collect personal information directly from children.</p>
+  <p>Advertising settings and any applicable age-related requirements will be configured in accordance with the platforms and services we use and applicable laws.</p>
+
+  <h2>6. Your Choices</h2>
+  <p>You can manage advertising privacy choices through available device settings and any consent or privacy controls presented in the game.</p>
+  <p>You may also limit or reset your device's advertising identifier through your device settings, where supported.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy when the game or its services change. Updated versions will be published on this page with a revised effective date.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>If you have questions about this Privacy Policy or FARM FLYOVER's privacy practices, contact:</p>
+  <p><strong>ROBIFIED Studios</strong><br>
+  Email: YOUR-STUDIO-EMAIL-HERE</p>
+
+  <footer>
+    © 2026 ROBIFIED Studios. All rights reserved.<br>
+    FARM FLYOVER is developed by ROBIFIED Studios.
+  </footer>
+</main>
+</body>
+</html>
